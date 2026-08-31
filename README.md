@@ -13,7 +13,7 @@
 
 ## Motivation
 
-This platform was built to modernize laboratory quality control operations by offering an enterprise-grade monorepo solution. The goal is to provide reliable, real-time alert workflows and Westgard rule evaluations, ensuring the accuracy of medical laboratory instruments.
+This platform was built to modernize laboratory quality control operations by offering an enterprise-grade monorepo solution. The goal is to provide reliable, real-time alert workflows and Westgard-rule-based QC validation while maintaining a scalable architecture suitable for heavy data throughput.
 
 ## 🌟 Platform Preview
 
@@ -74,8 +74,8 @@ This project is designed around backend reliability for laboratory operations:
 ### 1) Clone the repository
 
 ```bash
-git clone https://github.com/garma-a/QC_project.git
-cd QC_project
+git clone https://github.com/rekozzz/quality-control-management-system.git
+cd quality-control-management-system
 ```
 
 ### 2) Start PostgreSQL
@@ -135,7 +135,7 @@ Frontend default URL: `http://localhost:3000` (Next.js)
 
 ## Usage
 
-After starting both backend and frontend servers, you can navigate to `http://localhost:3000` to access the QC Dashboard. Log in with the technician or admin credentials created by the seed script to start monitoring machine tests, recording QC results, and resolving alerts.
+After starting both backend and frontend servers, you can navigate to `http://localhost:3000` to access the QC Dashboard. Log in with the technician or admin credentials created by the seed script.
 
 ## API Domains (Backend)
 
@@ -173,7 +173,7 @@ The backend API is highly optimized for enterprise-scale laboratory workloads. T
 - **Database Size:** ~8,000,000 rows (1,000,000 rows across all core tables: machines, tests, lots, runs, results, sections, users).
 - **Concurrency:** 50 simultaneous Virtual Users (VUs) constantly interacting with the system.
 - **Duration:** 3 minutes of sustained load.
-- **Test Workflow:** A full cycle (fetching dashboard, checking machine history, fetching QC machines, retrieving history, submitting new QC results, fetching alerts, etc.) simulating an active lab technician.
+- **Test Workflow:** A full cycle (fetching dashboard, checking machine history, fetching QC machines, retrieving history, submitting new QC results, fetching alerts, etc.) simulating an active laboratory technician.
 
 ### k6 Benchmark Results
 
@@ -209,7 +209,7 @@ Based on these verified results on an 8 million row dataset, the system demonstr
 - **Average API Latency:** An incredibly fast **~6.53ms** average response time across complex relational queries.
 - **Throughput:** Safely sustains **~149 requests per second** under constant load from 50 concurrent active technicians.
 - **Daily Request Capacity (24 Hours):** Running at a continuous average of 149 requests per second, the backend is capable of processing **~12.8 million requests every 24 hours**.
-- **Active Users Per Day:** Assuming a highly active laboratory technician makes roughly 500 API requests during their shift, this single node can comfortably support over **25,000 active users per day** without any performance degradation.
+- **Active Users Per Day:** Assuming a highly active laboratory technician makes roughly 500 API requests during their shift, this single node can comfortably support over **25,000 active users per day** while maintaining low latency.
 
 ## Useful Commands
 
@@ -232,11 +232,10 @@ From `apps/frontend`:
 
 ## Contributing
 
-We welcome contributions to the AHC QC Project! If you want to contribute, please clone the repo, run the local environment as described in the Quick Start section, and open a pull request with your changes.
+We welcome contributions to the AHC QC Project! If you want to contribute, please clone the repo, run the local environment as described in the Quick Start section, and open a pull request with your improvements.
 
 ## Contributors
 
-<a href="https://github.com/garma-a/qc_project/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=garma-a/qc_project" alt="Contributors" />
+<a href="https://github.com/rekozzz/quality-control-management-system/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=rekozzz/quality-control-management-system" alt="Contributors" />
 </a>
-
